@@ -1,0 +1,87 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    overflow: hidden; 
+}
+
+#container {
+    width: 1500px;
+    height: 90vh;
+    background-color: dimgray;
+    display: flex;
+    flex-direction: column;
+    padding: 60px;
+    box-sizing: border-box;
+    gap: 60px;
+}
+
+#display {
+    width: 100%;
+    flex: 3;
+    background-color: white;
+}
+
+#button {
+    width: 100%;
+    flex: 7;
+    background-color: dimgray;
+    display: flex;
+    gap: 20px;
+}
+
+    #left {
+        display: flex;
+        flex: 3;
+        flex-direction: column;
+        background-color: aliceblue;
+    }
+
+        #top {
+            display: flex;
+            flex: 1;
+            flex-wrap: wrap;
+        }
+
+            #top button {
+                width: 33.3%;
+                height: 25%;
+                box-sizing: border-box;
+                flex-shrink: 0;
+                overflow: hidden;
+                padding: 0;
+                font-size: 200px;
+            }
+
+                #clear {
+                    background-color: #fabebe;
+                    color: red;
+                }
+
+                #equal {
+                    background-color: orange;
+                }
+
+
+
+
+    #right {
+        display: flex;
+        flex: 1;
+        flex-direction: column;
+        background-color: aliceblue;
+    }
+
+        #right button {
+            flex: 1;
+            height: 25%;
+            box-sizing: border-box;
+            flex-shrink: 0;
+            overflow: hidden;
+            padding: 0;
+            font-size: 200px;
+            background-color: orange;
+        }
+
+   
