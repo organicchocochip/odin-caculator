@@ -3,7 +3,7 @@ body {
     justify-content: center;
     align-items: center;
     height: 100vh;
-    overflow: hidden; 
+    overflow: hidden;
 }
 
 #container {
@@ -18,9 +18,12 @@ body {
 }
 
 #display {
+    display: flex;
+    align-items: center;
     width: 100%;
     flex: 3;
     background-color: white;
+    font-size: 300px;
 }
 
 #button {
